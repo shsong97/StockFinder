@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Database (SQLite files)
+data/stockfinder.db
+data/stockfinder.db-shm
+data/stockfinder.db-wal
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/

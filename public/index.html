@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StockFinder - 주식 검색</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📈 StockFinder</h1>
+            <p>한국 주식 정보를 검색하세요</p>
+        </header>
+        
+        <main>
+            <div class="search-container">
+                <div class="search-wrapper">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="주식 종목명 또는 심볼 입력..."
+                        autocomplete="off"
+                    >
+                    <div id="autocomplete" class="autocomplete-dropdown"></div>
+                </div>
+                <button id="searchButton">검색</button>
+            </div>
+            
+            <div id="results" class="results-container"></div>
+            
+            <div class="favorites-section">
+                <h2>📌 관심종목</h2>
+                <div id="favorites" class="favorites-container">
+                    <p class="empty-message">관심종목이 없습니다. 검색 결과에서 ⭐를 클릭하여 추가하세요.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Chart Modal -->
+    <div id="chartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="chartTitle">주가 차트</h2>
+                <span class="close" onclick="closeChartModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <canvas id="stockChart"></canvas>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
